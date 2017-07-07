@@ -10,3 +10,11 @@
 ### Event dispaly
 * PMreconRev_dispMEC.cc
 * PMrecon_disptmp.cc
+
+### All processing for MC
+* scbn /home/cvson/dataProcess/neut5d3d2
+1. IngAddNoisePMMCRev
+2. PMreconRev
+3. PMAnaRevRev
+4. PMGetOnlyBasicMC
+5. (many) PMCCQEAnaRev_addpionFS
